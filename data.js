@@ -181,21 +181,36 @@ window.SITE_DATA = {
     Leave file as "" until the file is uploaded.
   */
   certificates: [
+    { name: "AMD AI Developer", issuer: "AMD", date: "Dec 2026", file: "certificates/amd-ai-developer-2026.pdf" },
+    { name: "NC State Data Security Training", issuer: "NC State University", date: "Oct 2025", file: "certificates/nc-state-data-security-2025-2026.png" },
+    { name: "NC State Data Security Training", issuer: "NC State University", date: "Oct 2024", file: "certificates/nc-state-data-security-2024-2025.png" },
     { name: "Certificate of Reviewing — Environmental and Experimental Botany", issuer: "Elsevier", date: "Jan 2024", file: "" },
-    { name: "Certificate of Reviewing — Genomics", issuer: "Elsevier", date: "Jul 2023", file: "" },
+    { name: "NC State Data Security Training", issuer: "NC State University", date: "Nov 2023", file: "certificates/nc-state-data-security-2023-2024.png" },
     { name: "Certificate of Reviewing — Industrial Crops and Products", issuer: "Elsevier", date: "Sep 2023", file: "" },
     { name: "Certificate of Reviewing — South African Journal of Botany", issuer: "Elsevier", date: "Sep 2023", file: "" },
+    { name: "Certificate of Reviewing — Genomics", issuer: "Elsevier", date: "Jul 2023", file: "" },
+    { name: "Sigma Xi Membership", issuer: "Sigma Xi, The Scientific Research Honor Society", date: "Jun 2023", file: "certificates/sigma-xi-membership-certificate.jpg" },
+    { name: "Chemical Hygiene Plan", issuer: "NC State University", date: "Jan 2023", file: "" },
+    { name: "Lab Biological Safety", issuer: "NC State University", date: "Jan 2023", file: "" },
+    { name: "Best Researcher Award", issuer: "Science Father & International Young Scientist Award", date: "Dec 2022", file: "https://www.youtube.com/watch?v=Nb-rr1NQZjM" },
+    { name: "NC State Data Security Training", issuer: "NC State University", date: "Nov 2022", file: "certificates/nc-state-data-security-2022-2023.png" },
+    { name: "Young Researcher Award", issuer: "Institute of Scholars (InSc)", date: "May 2022", file: "" },
+    { name: "Oral Presentation Award — 5th Seminar Student Series", issuer: "CSIR-Institute of Himalayan Bioresource Technology", date: "Sep 2021", file: "" },
     { name: "Certificate of Reviewing — Journal of Functional Foods", issuer: "Elsevier", date: "May 2021", file: "" },
+    { name: "Certificate of Poster Presentation — International Symposium on Advances in Plant Biotechnology", issuer: "ICAR-IIAB", date: "Apr 2021", file: "" },
     { name: "Certificate of Reviewing — PLOS ONE", issuer: "PLOS", date: "Feb 2021", file: "" },
     { name: "Certificate of Reviewing — Informatics in Medicine Unlocked", issuer: "Elsevier", date: "Oct 2020", file: "" },
     { name: "Reviewer — International Journal of Genetics and Genomics", issuer: "Science Publishing Group", date: "Jul 2019", file: "" },
     { name: "Bioinformatics Tools and Its Applications in Agriculture", issuer: "CSK Himachal Pradesh Agricultural University, Palampur", date: "Feb 2019", file: "" },
-    { name: "Illumina NovaSeq Sequencing Training Program", issuer: "Illumina, Inc.", date: "Sep 2017", file: "" },
+    { name: "Certificate of Poster Presentation — Har Gobind Khorana Symposium", issuer: "", date: "Dec 2017", file: "" },
+    { name: "Illumina NovaSeq Sequencing Training Program", issuer: "Illumina, Inc.", date: "Sep 2017", file: "certificates/illumina-novaseq-2017.jpg" },
     { name: "Post-transcriptional Control of Gene Expression in Eukaryotes", issuer: "Global Initiative for Academic Network Programme (MHRD, Govt. of India)", date: "Feb 2017", file: "" },
     { name: "Next Generation Sequencing Data Analysis", issuer: "Bionivid Technology Pvt. Ltd.", date: "Dec 2015", file: "" },
+    { name: "Certificate of Poster Presentation — 3rd International Plant Physiology Congress", issuer: "", date: "Dec 2015", file: "" },
     { name: "CSIR-NET — National Eligibility Test", issuer: "Council of Scientific & Industrial Research", date: "Jun 2014", file: "" },
     { name: "Scientific and Technical Workshop on Animal Experimentation", issuer: "HYGIA Institute of Pharmaceutical Education & Research", date: "Apr 2013", file: "" },
-    { name: "CSIR-NET — National Eligibility Test", issuer: "Council of Scientific & Industrial Research", date: "Jun 2012", file: "" }
+    { name: "CSIR-NET — National Eligibility Test", issuer: "Council of Scientific & Industrial Research", date: "Jun 2012", file: "" },
+    { name: "UP-CET PhD-2012", issuer: "Dr. Ram Manohar Lohia Avadh University", date: "Jun 2012", file: "" }
   ],
 
   /*
