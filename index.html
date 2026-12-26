@@ -36,6 +36,7 @@
       <a href="#publications">Publications</a>
       <a href="#experience">Experience</a>
       <a href="#editorial">Editorial</a>
+      <a href="#certificates">Certificates</a>
       <a href="#contact">Contact</a>
     </nav>
     <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle dark mode">Dark</button>
@@ -105,6 +106,10 @@
     <h2 id="awards-heading">Awards &amp; memberships</h2>
     <ul class="tags" id="awardsList"></ul>
   </section>
+  <section id="certificates" aria-labelledby="certificates-heading">
+    <h2 id="certificates-heading">Certificates</h2>
+    <div id="certificatesList"></div>
+  </section>
   <section id="contact" aria-labelledby="contact-heading">
     <h2 id="contact-heading">Contact</h2>
     <div class="card">
@@ -173,6 +178,14 @@
     return '<article class="card"><h3>' + esc(s.heading) + '</h3><p class="muted" style="margin-bottom:0">' + esc(s.items) + "</p></article>";
   }).join("");
   el("editorialList").innerHTML = (D.editorial || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("");
+  el("certificatesList").innerHTML = (D.certificates || []).map(function (c) {
+    return '<article class="card"><h3>' + esc(c.name) + "</h3>" +
+      '<p class="muted" style="margin:0">' + esc(c.issuer || "") + (c.date ? " \u00B7 " + esc(c.date) : "") + "</p>" +
+      (c.file
+        ? '<p style="margin-bottom:0"><a href="' + esc(c.file) + '" target="_blank" rel="noopener noreferrer">View certificate</a></p>'
+        : '<p class="muted" style="margin-bottom:0">Certificate file to be added.</p>') +
+      "</article>";
+  }).join("");
   el("awardsList").innerHTML = (D.awards || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("");
   /* ---------- Publications: manual list + ORCID auto-sync merge ----------
      Manual entries in data.js are the curated baseline and always win.

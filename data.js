@@ -172,6 +172,33 @@ window.SITE_DATA = {
   ],
 
   /*
+    ---------- Certificates ----------
+    Each entry: name, issuer, date, and file.
+    When you have a certificate file, put it in the
+    certificates/ folder of this repository and set file to
+    its path, e.g. file: "certificates/csir-net-2014.pdf".
+    A "View certificate" link then appears automatically.
+    Leave file as "" until the file is uploaded.
+  */
+  certificates: [
+    { name: "Certificate of Reviewing — Environmental and Experimental Botany", issuer: "Elsevier", date: "Jan 2024", file: "" },
+    { name: "Certificate of Reviewing — Genomics", issuer: "Elsevier", date: "Jul 2023", file: "" },
+    { name: "Certificate of Reviewing — Industrial Crops and Products", issuer: "Elsevier", date: "Sep 2023", file: "" },
+    { name: "Certificate of Reviewing — South African Journal of Botany", issuer: "Elsevier", date: "Sep 2023", file: "" },
+    { name: "Certificate of Reviewing — Journal of Functional Foods", issuer: "Elsevier", date: "May 2021", file: "" },
+    { name: "Certificate of Reviewing — PLOS ONE", issuer: "PLOS", date: "Feb 2021", file: "" },
+    { name: "Certificate of Reviewing — Informatics in Medicine Unlocked", issuer: "Elsevier", date: "Oct 2020", file: "" },
+    { name: "Reviewer — International Journal of Genetics and Genomics", issuer: "Science Publishing Group", date: "Jul 2019", file: "" },
+    { name: "Bioinformatics Tools and Its Applications in Agriculture", issuer: "CSK Himachal Pradesh Agricultural University, Palampur", date: "Feb 2019", file: "" },
+    { name: "Illumina NovaSeq Sequencing Training Program", issuer: "Illumina, Inc.", date: "Sep 2017", file: "" },
+    { name: "Post-transcriptional Control of Gene Expression in Eukaryotes", issuer: "Global Initiative for Academic Network Programme (MHRD, Govt. of India)", date: "Feb 2017", file: "" },
+    { name: "Next Generation Sequencing Data Analysis", issuer: "Bionivid Technology Pvt. Ltd.", date: "Dec 2015", file: "" },
+    { name: "CSIR-NET — National Eligibility Test", issuer: "Council of Scientific & Industrial Research", date: "Jun 2014", file: "" },
+    { name: "Scientific and Technical Workshop on Animal Experimentation", issuer: "HYGIA Institute of Pharmaceutical Education & Research", date: "Apr 2013", file: "" },
+    { name: "CSIR-NET — National Eligibility Test", issuer: "Council of Scientific & Industrial Research", date: "Jun 2012", file: "" }
+  ],
+
+  /*
     ---------- Automatic publication updates (ORCID sync) ----------
     A weekly GitHub Action checks your ORCID record (and OpenAlex)
     and refreshes publications-auto.json. The page then ADDS any
