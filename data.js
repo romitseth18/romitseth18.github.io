@@ -33,7 +33,7 @@ window.SITE_DATA = {
   // Accent colour used for headings, buttons and links.
   // Try: "#5b2a86" (purple), "#1b6b4a" (green), "#8a3324" (brick),
   //      "#14507a" (blue), "#7a4a12" (bronze)
-  accentColor: "#5b2a86",
+  accentColor: "#1b6b4a",
 
   /* ---------- Profile ---------- */
   name: "Dr Romit Seth",
