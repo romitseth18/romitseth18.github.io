@@ -1,0 +1,321 @@
+{
+  "generated_at": "2026-12-26T19:45:38Z",
+  "sources": [
+    "orcid"
+  ],
+  "orcid": "0000-0003-3472-1394",
+  "openalex_author": "A5036299046",
+  "count": 31,
+  "publications": [
+    {
+      "authors": "Mondal, K., Seth, R., Rathour, R., & Sharma, K. D.",
+      "year": 2025,
+      "title": "Alterations in starch, sucrose, and abscisic acid metabolism under drought stress in contrasting genotypes of chickpea",
+      "journal": "Journal of Biosciences, 50",
+      "link": "https://doi.org/10.1007/s12038-025-00515-5",
+      "featured": false,
+      "doi": "10.1007/s12038-025-00515-5",
+      "source": "orcid"
+    },
+    {
+      "authors": "Seth, R., Fiecke, C., Ma, G., Perkins-Veazie, P., Cavagnaro, P., Ferruzzi, M. G., & Iorizzo, M.",
+      "year": 2025,
+      "title": "Characterization of anthocyanins, phenolics, and flavonoids in a global carrot collection through application of chemometrics and FT-NIR spectroscopy",
+      "journal": "Food Chemistry: X, 29, 102807",
+      "link": "https://doi.org/10.1016/j.fochx.2025.102807",
+      "featured": false,
+      "doi": "10.1016/j.fochx.2025.102807",
+      "source": "orcid"
+    },
+    {
+      "authors": "",
+      "year": 2025,
+      "title": "Deep transcriptome and metabolome analysis to dissect untapped spatial dynamics of specialized metabolism in Saussurea costus (Falc.) Lipsch",
+      "journal": "Functional & Integrative Genomics",
+      "link": "",
+      "featured": false,
+      "doi": "",
+      "source": "orcid"
+    },
+    {
+      "authors": "Mengist, M. F., Abid, M. A., Grace, M. H., Seth, R., Bassil, N., Kay, C. D., Dare, A. P., Chagné, D., Espley, R. V., Neilson, A., Lila, M. A., Ferruzzi, M., & Iorizzo, M.",
+      "year": 2025,
+      "title": "Identification and functional characterization of BAHD acyltransferases associated with anthocyanin acylation in blueberry",
+      "journal": "Horticulture Research, 12",
+      "link": "https://doi.org/10.1093/hr/uhaf041",
+      "featured": false,
+      "doi": "10.1093/hr/uhaf041",
+      "source": "orcid"
+    },
+    {
+      "authors": "Bhagat, N., Sharma, T., Maurya, V., Sharma, A., Seth, R., Kaur, I., Reddy, A. H., & Kumar, R.",
+      "year": 2025,
+      "title": "Nature's nutraceuticals: Harvesting health from fruits and vegetables",
+      "journal": "Novel Bioproducts through Metabolic Engineering of Secondary Metabolites, 115-128",
+      "link": "https://doi.org/10.1016/b978-0-443-40529-7.00018-4",
+      "featured": false,
+      "doi": "10.1016/b978-0-443-40529-7.00018-4",
+      "source": "orcid"
+    },
+    {
+      "authors": "Maurya, V., Singh, N., Sharma, A., Seth, R., Sharma, R. K., & Kumar, R.",
+      "year": 2025,
+      "title": "Omics approaches in secondary metabolite pathways of plants",
+      "journal": "Novel Bioproducts through Metabolic Engineering of Secondary Metabolites, 227-248",
+      "link": "https://doi.org/10.1016/b978-0-443-40529-7.00012-3",
+      "featured": false,
+      "doi": "10.1016/b978-0-443-40529-7.00012-3",
+      "source": "orcid"
+    },
+    {
+      "authors": "Seth, R., Devi, A., Dolkar, P., Parmar, R., Sharma, S., Sharma, B., Dhyani, P., Stobdan, T., & Sharma, R. K.",
+      "year": 2025,
+      "title": "Unveiling transcriptional regulation underpinning chilling and frost stress response in Trans-Himalayan Hippophae tibetana L",
+      "journal": "Plant Molecular Biology, 115",
+      "link": "https://doi.org/10.1007/s11103-025-01619-0",
+      "featured": false,
+      "doi": "10.1007/s11103-025-01619-0",
+      "source": "orcid"
+    },
+    {
+      "authors": "Jayaswall, K., Sagar, R., Jayaswal, D., Kumar, A., Singh, S. P., Seth, R., Sharma, H., Kumar, D., Mahajan, V., Kumar, S., & Singh, M.",
+      "year": 2024,
+      "title": "Development of Allium cepa potential intron polymorphism markers for molecular breeding of Alliums",
+      "journal": "South African Journal of Botany, 164, 209-220",
+      "link": "https://doi.org/10.1016/j.sajb.2023.11.050",
+      "featured": false,
+      "doi": "10.1016/j.sajb.2023.11.050",
+      "source": "orcid"
+    },
+    {
+      "authors": "Seth, R., Iorizzo, M., Maritim, T. K., & Kumar Sharma, R.",
+      "year": 2024,
+      "title": "Editorial: Epigenetic and gene regulation underlying crosstalk in plant development and stress responses",
+      "journal": "Frontiers in Genetics, 15",
+      "link": "https://doi.org/10.3389/fgene.2024.1427102",
+      "featured": false,
+      "doi": "10.3389/fgene.2024.1427102",
+      "source": "orcid"
+    },
+    {
+      "authors": "Pal, P., Masand, M., Sharma, S., Seth, R., Singh, G., Singh, S., Kumar, A., & Sharma, R. K.",
+      "year": 2023,
+      "title": "Genome-wide transcriptional profiling and physiological investigation elucidating the molecular mechanism of multiple abiotic stress response in Stevia rebaudiana Bertoni",
+      "journal": "Scientific Reports, 13",
+      "link": "https://doi.org/10.1038/s41598-023-46000-7",
+      "featured": false,
+      "doi": "10.1038/s41598-023-46000-7",
+      "source": "orcid"
+    },
+    {
+      "authors": "Coe, K., Bostan, H., Rolling, W., Turner-Hissong, S., Macko-Podgórni, A., Senalik, D., Liu, S., Seth, R., Curaba, J., Mengist, M. F., Grzebelus, D., Van Deynze, A., Dawson, J., Ellison, S., Simon, P., & Iorizzo, M.",
+      "year": 2023,
+      "title": "Population genomics identifies genetic signatures of carrot domestication and improvement and uncovers the origin of high-carotenoid orange carrots",
+      "journal": "Nature Plants, 9, 1643-1658",
+      "link": "https://doi.org/10.1038/s41477-023-01526-6",
+      "featured": false,
+      "doi": "10.1038/s41477-023-01526-6",
+      "source": "orcid"
+    },
+    {
+      "authors": "Seth, R., Devi, A., Sharma, B., Masand, M., Singh, G., Pal, P., Holkar, A., Sharma, S., Sharma, V., Negi, S., & Sharma, R. K.",
+      "year": 2022,
+      "title": "An Integrative Transcriptional Network Revealed Spatial Molecular Interplay Underlying Alantolactone and Inulin Biosynthesis in Inula racemosa Hook f.",
+      "journal": "International Journal of Molecular Sciences, 23, 11213",
+      "link": "https://doi.org/10.3390/ijms231911213",
+      "featured": false,
+      "doi": "10.3390/ijms231911213",
+      "source": "orcid"
+    },
+    {
+      "authors": "Parmar, R., Seth, R., & Sharma, R. K.",
+      "year": 2022,
+      "title": "Genome-wide identification and characterization of functionally relevant microsatellite markers from transcription factor genes of Tea (Camellia sinensis (L.) O. Kuntze)",
+      "journal": "Scientific Reports, 12",
+      "link": "https://doi.org/10.1038/s41598-021-03848-x",
+      "featured": false,
+      "doi": "10.1038/s41598-021-03848-x",
+      "source": "orcid"
+    },
+    {
+      "authors": "Seth, R., Bhandawat, A., Maritim, T. K., & Sharma, R. K.",
+      "year": 2022,
+      "title": "Next-Gen Approaches to Understand Plant-Microbe Interactions Providing Abiotic Stress Tolerance in Plants",
+      "journal": "Microbial Based Land Restoration Handbook, Volume 1, 59-72",
+      "link": "https://doi.org/10.1201/9781003147091-4",
+      "featured": false,
+      "doi": "10.1201/9781003147091-4",
+      "source": "orcid"
+    },
+    {
+      "authors": "Devi, A., Seth, R., Masand, M., Singh, G., Holkar, A., Sharma, S., Singh, A., & Sharma, R. K.",
+      "year": 2022,
+      "title": "Spatial Genomic Resource Reveals Molecular Insights into Key Bioactive-Metabolite Biosynthesis in Endangered Angelica glauca Edgew",
+      "journal": "International Journal of Molecular Sciences, 23, 11064",
+      "link": "https://doi.org/10.3390/ijms231911064",
+      "featured": false,
+      "doi": "10.3390/ijms231911064",
+      "source": "orcid"
+    },
+    {
+      "authors": "Kiran, A., Sharma, P., Awasthi, R., Nayyar, H., Seth, R., Chandel, S. S., Siddique, K. H., Zinta, G., & Sharma, K. D.",
+      "year": 2021,
+      "title": "Disruption of carbohydrate and proline metabolism in anthers under low temperature causes pollen sterility in chickpea",
+      "journal": "Environmental and Experimental Botany, 188, 104500",
+      "link": "https://doi.org/10.1016/j.envexpbot.2021.104500",
+      "featured": false,
+      "doi": "10.1016/j.envexpbot.2021.104500",
+      "source": "orcid"
+    },
+    {
+      "authors": "Sharma, B., Seth, R., Thakur, S., Parmar, R., Masand, M., Devi, A., Singh, G., Dhyani, P., Choudhary, S., & Sharma, R. K.",
+      "year": 2021,
+      "title": "Genome-wide transcriptional analysis unveils the molecular basis of organ-specific expression of isosteroidal alkaloids biosynthesis in critically endangered Fritillaria roylei Hook.",
+      "journal": "Phytochemistry, 187, 112772",
+      "link": "https://doi.org/10.1016/j.phytochem.2021.112772",
+      "featured": false,
+      "doi": "10.1016/j.phytochem.2021.112772",
+      "source": "orcid"
+    },
+    {
+      "authors": "Maritim, T. K., Seth, R., Parmar, R., & Sharma, R. K.",
+      "year": 2021,
+      "title": "Multiple-genotypes transcriptional analysis revealed candidates genes and nucleotide variants for improvement of quality characteristics in tea (Camellia sinensis (L.) O. Kuntze)",
+      "journal": "Genomics, 113, 305-316",
+      "link": "https://doi.org/10.1016/j.ygeno.2020.12.020",
+      "featured": false,
+      "doi": "10.1016/j.ygeno.2020.12.020",
+      "source": "orcid"
+    },
+    {
+      "authors": "Maritim, T. K., Masand, M., Seth, R., & Sharma, R. K.",
+      "year": 2021,
+      "title": "Transcriptional analysis reveals key insights into seasonal induced anthocyanin degradation and leaf color transition in purple tea (Camellia sinensis (L.) O. Kuntze)",
+      "journal": "Scientific Reports, 11",
+      "link": "https://doi.org/10.1038/s41598-020-80437-4",
+      "featured": false,
+      "doi": "10.1038/s41598-020-80437-4",
+      "source": "orcid"
+    },
+    {
+      "authors": "Seth, R., Maritim, T. K., Parmar, R., & Sharma, R. K.",
+      "year": 2021,
+      "title": "Underpinning the molecular programming attributing heat stress associated thermotolerance in tea (Camellia sinensis (L.) O. Kuntze)",
+      "journal": "Horticulture Research, 8",
+      "link": "https://doi.org/10.1038/s41438-021-00532-z",
+      "featured": false,
+      "doi": "10.1038/s41438-021-00532-z",
+      "source": "orcid"
+    },
+    {
+      "authors": "Singh, G., Pal, P., Masand, M., Seth, R., Kumar, A., Singh, S., & Sharma, R. K.",
+      "year": 2020,
+      "title": "Comparative transcriptome analysis revealed gamma-irradiation mediated disruption of floral integrator gene(s) leading to prolonged vegetative phase in Stevia rebaudiana Bertoni",
+      "journal": "Plant Physiology and Biochemistry, 148, 90-102",
+      "link": "https://doi.org/10.1016/j.plaphy.2020.01.004",
+      "featured": false,
+      "doi": "10.1016/j.plaphy.2020.01.004",
+      "source": "orcid"
+    },
+    {
+      "authors": "Dhyani, P., Sharma, B., Singh, P., Masand, M., Seth, R., & Sharma, R. K.",
+      "year": 2020,
+      "title": "Genome-wide discovery of microsatellite markers and, population genetic diversity inferences revealed high anthropogenic pressure on endemic populations of Trillium govanianum",
+      "journal": "Industrial Crops and Products, 154, 112698",
+      "link": "https://doi.org/10.1016/j.indcrop.2020.112698",
+      "featured": false,
+      "doi": "10.1016/j.indcrop.2020.112698",
+      "source": "orcid"
+    },
+    {
+      "authors": "Nag, A., Choudhary, S., Masand, M., Parmar, R., Bhandawat, A., Seth, R., Singh, G., Dhyani, P., & Sharma, R. K.",
+      "year": 2020,
+      "title": "Spatial transcriptional dynamics of geographically separated genotypes revealed key regulators of podophyllotoxin biosynthesis in Podophyllum hexandrum",
+      "journal": "Industrial Crops and Products, 147, 112247",
+      "link": "https://doi.org/10.1016/j.indcrop.2020.112247",
+      "featured": false,
+      "doi": "10.1016/j.indcrop.2020.112247",
+      "source": "orcid"
+    },
+    {
+      "authors": "Bhandawat, A., Sharma, V., Singh, P., Seth, R., Nag, A., Kaur, J., & Sharma, R. K.",
+      "year": 2019,
+      "title": "Discovery and Utilization of EST-SSR Marker Resource for Genetic Diversity and Population Structure Analyses of a Subtropical Bamboo, Dendrocalamus hamiltonii",
+      "journal": "Biochemical Genetics, 57, 652-672",
+      "link": "https://doi.org/10.1007/s10528-019-09914-4",
+      "featured": false,
+      "doi": "10.1007/s10528-019-09914-4",
+      "source": "orcid"
+    },
+    {
+      "authors": "Singh, G., Singh, G., Seth, R., Parmar, R., Singh, P., Singh, V., Kumar, S., & Sharma, R. K.",
+      "year": 2019,
+      "title": "Functional annotation and characterization of hypothetical protein involved in blister blight tolerance in tea (Camellia sinensis (L) O. Kuntze)",
+      "journal": "Journal of Plant Biochemistry and Biotechnology, 28, 447-459",
+      "link": "https://doi.org/10.1007/s13562-019-00492-5",
+      "featured": false,
+      "doi": "10.1007/s13562-019-00492-5",
+      "source": "orcid"
+    },
+    {
+      "authors": "Seth, R., Bhandawat, A., Parmar, R., Singh, P., Kumar, S., & Sharma, R. K.",
+      "year": 2019,
+      "title": "Global Transcriptional Insights of Pollen-Pistil Interactions Commencing Self-Incompatibility and Fertilization in Tea [Camellia sinensis (L.) O. Kuntze]",
+      "journal": "International Journal of Molecular Sciences, 20, 539",
+      "link": "https://doi.org/10.3390/ijms20030539",
+      "featured": false,
+      "doi": "10.3390/ijms20030539",
+      "source": "orcid"
+    },
+    {
+      "authors": "Parmar, R., Seth, R., Singh, P., Singh, G., Kumar, S., & Sharma, R. K.",
+      "year": 2019,
+      "title": "Transcriptional profiling of contrasting genotypes revealed key candidates and nucleotide variations for drought dissection in Camellia sinensis (L.) O. Kuntze",
+      "journal": "Scientific Reports, 9",
+      "link": "https://doi.org/10.1038/s41598-019-43925-w",
+      "featured": false,
+      "doi": "10.1038/s41598-019-43925-w",
+      "source": "orcid"
+    },
+    {
+      "authors": "Bhandawat, A., Singh, G., Seth, R., Singh, P., & Sharma, R. K.",
+      "year": 2017,
+      "title": "Genome-wide transcriptional profiling to elucidate key candidates involved in bud burst and rattling growth in a subtropical bamboo (Dendrocalamus hamiltonii)",
+      "journal": "Frontiers in Plant Science, 7",
+      "link": "https://doi.org/10.3389/fpls.2016.02038",
+      "featured": false,
+      "doi": "10.3389/fpls.2016.02038",
+      "source": "orcid"
+    },
+    {
+      "authors": "Singh, P., Singh, G., Bhandawat, A., Singh, G., Parmar, R., Seth, R., & Sharma, R. K.",
+      "year": 2017,
+      "title": "Spatial transcriptome analysis provides insights of key gene(s) involved in steroidal saponin biosynthesis in medicinally important herb Trillium govanianum",
+      "journal": "Scientific Reports, 7",
+      "link": "https://doi.org/10.1038/srep45295",
+      "featured": false,
+      "doi": "10.1038/srep45295",
+      "source": "orcid"
+    },
+    {
+      "authors": "Jayaswall, K., Mahajan, P., Singh, G., Parmar, R., Seth, R., Raina, A., Swarnkar, M. K., Singh, A. K., Shankar, R., & Sharma, R. K.",
+      "year": 2016,
+      "title": "Transcriptome Analysis Reveals Candidate Genes involved in Blister Blight defense in Tea (Camellia sinensis (L) Kuntze)",
+      "journal": "Scientific Reports, 6",
+      "link": "https://doi.org/10.1038/srep30412",
+      "featured": false,
+      "doi": "10.1038/srep30412",
+      "source": "orcid"
+    },
+    {
+      "authors": "",
+      "year": null,
+      "title": "Population Genomics and Genomics-Assisted Trait Improvement in Tea (Camellia sinensis (L.) O. Kuntze)",
+      "journal": "",
+      "link": "https://doi.org/10.1007/1383",
+      "featured": false,
+      "doi": "10.1007/1383",
+      "source": "orcid"
+    }
+  ]
+}
