@@ -1,0 +1,47 @@
+# Automatically keeps publications-auto.json up to date from ORCID
+# (primary) and OpenAlex (secondary). Runs weekly and on demand.
+# The website merges this file with the hand-curated list in data.js —
+# manual entries always win and are never overwritten by this workflow.
+name: Update publications from ORCID
+
+on:
+  schedule:
+    # Every Monday at 06:00 UTC. Note: GitHub may disable scheduled
+    # workflows in public repositories after 60 days without repository
+    # activity; if updates stop, re-enable this workflow in the Actions tab.
+    - cron: "0 6 * * 1"
+  workflow_dispatch: {} # manual "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-publications
+  cancel-in-progress: false
+
+jobs:
+  update-publications:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch publications from ORCID / OpenAlex
+        run: python3 scripts/update_publications.py
+
+      - name: Commit only if publications changed
+        run: |
+          if git diff --quiet -- publications-auto.json; then
+            echo "No new publications; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add publications-auto.json
+          git commit -m "Update publications from ORCID"
+          git push
