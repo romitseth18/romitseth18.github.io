@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:14:40Z",
+  "generated_at": "2026-12-28T15:44:48Z",
   "sources": [
     "orcid",
     "openalex"
@@ -99,10 +99,10 @@
       "source": "orcid"
     },
     {
-      "authors": "",
+      "authors": "Seth, R., Iorizzo, M., Maritim, T. K., & Kumar Sharma, R.",
       "year": 2024,
       "title": "Editorial: Epigenetic and gene regulation underlying crosstalk in plant development and stress responses",
-      "journal": "Frontiers in Genetics",
+      "journal": "Frontiers in Genetics, 15",
       "link": "https://doi.org/10.3389/fgene.2024.1427102",
       "featured": false,
       "doi": "10.3389/fgene.2024.1427102",
@@ -112,17 +112,17 @@
       "authors": "Jayaswall, K., Sagar, R., Jayaswal, D., Kumar, A., Singh, S. P., Seth, R., Sharma, H., Kumar, D., Mahajan, V. B., Kumar, S., & Singh, M.",
       "year": 2023,
       "title": "Development of Allium cepa potential intron polymorphism markers for molecular breeding of Alliums",
-      "journal": "South African Journal of Botany",
+      "journal": "South African Journal of Botany, 164, 209-220",
       "link": "https://doi.org/10.1016/j.sajb.2023.11.050",
       "featured": false,
       "doi": "10.1016/j.sajb.2023.11.050",
       "source": "openalex"
     },
     {
-      "authors": "Pal, P., Masand, M., Sharma, S., Seth, R., Singh, G., Singh, S., Kumar, A., & Sharma, R. K.",
+      "authors": "",
       "year": 2023,
       "title": "Genome-wide transcriptional profiling and physiological investigation elucidating the molecular mechanism of multiple abiotic stress response in Stevia rebaudiana Bertoni",
-      "journal": "Scientific Reports, 13",
+      "journal": "Scientific Reports",
       "link": "https://doi.org/10.1038/s41598-023-46000-7",
       "featured": false,
       "doi": "10.1038/s41598-023-46000-7",
@@ -149,10 +149,10 @@
       "source": "orcid"
     },
     {
-      "authors": "",
+      "authors": "Seth, R., Devi, A., Sharma, B., Masand, M., Singh, G., Pal, P., Holkar, A., Sharma, S., Sharma, V., Negi, S., & Sharma, R. K.",
       "year": 2022,
       "title": "An Integrative Transcriptional Network Revealed Spatial Molecular Interplay Underlying Alantolactone and Inulin Biosynthesis in Inula racemosa Hook f.",
-      "journal": "International Journal of Molecular Sciences",
+      "journal": "International Journal of Molecular Sciences, 23, 11213",
       "link": "https://doi.org/10.3390/ijms231911213",
       "featured": false,
       "doi": "10.3390/ijms231911213",
@@ -179,20 +179,20 @@
       "source": "orcid"
     },
     {
-      "authors": "Devi, A., Seth, R., Masand, M., Singh, G., Holkar, A., Sharma, S., Singh, A., & Sharma, R. K.",
+      "authors": "",
       "year": 2022,
       "title": "Spatial Genomic Resource Reveals Molecular Insights into Key Bioactive-Metabolite Biosynthesis in Endangered Angelica glauca Edgew",
-      "journal": "International Journal of Molecular Sciences, 23, 11064",
+      "journal": "International Journal of Molecular Sciences",
       "link": "https://doi.org/10.3390/ijms231911064",
       "featured": false,
       "doi": "10.3390/ijms231911064",
       "source": "orcid"
     },
     {
-      "authors": "",
+      "authors": "Kiran, A., Sharma, P., Awasthi, R., Nayyar, H., Seth, R., Chandel, S. S., Siddique, K. H., Zinta, G., & Sharma, K. D.",
       "year": 2021,
       "title": "Disruption of carbohydrate and proline metabolism in anthers under low temperature causes pollen sterility in chickpea",
-      "journal": "Environmental and Experimental Botany",
+      "journal": "Environmental and Experimental Botany, 188, 104500",
       "link": "https://doi.org/10.1016/j.envexpbot.2021.104500",
       "featured": false,
       "doi": "10.1016/j.envexpbot.2021.104500",
